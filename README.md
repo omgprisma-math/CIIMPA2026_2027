@@ -1,3 +1,5 @@
+# Hola Amigos 😃
+
 # Entrenamiento CIIMPAtico
 Este es el repositorio donde dejaremos constancia de los problemas resueltos
 a modo de entrenamiento.
