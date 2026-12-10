@@ -1,0 +1,20 @@
+\clinesol[Alberto Velásquez]
+Como $2n > 1^n$, es cierto que $(2n)^{1/n} > 1$, por lo que podemos
+escribir $(2n)^{1/n} = 1 + k_n$, con $k_n > 0$.
+Notemos que para $n \geq 2$, se cumple la desigualdad extendida
+de Bernoulli.
+$$
+    2n = (1 + k_n)^n > \frac{n(n - 1)}{2} k_n^2
+$$
+Por lo que $\frac{4}{n - 1} > k_n^2$. Para más facilidad, podemos
+analizar el comportamiento de la $1$-cola, que converge a lo mismo.
+$$
+    (2(n + 1))^{1/(n + 1)} - 1 = k_{n + 1} < \sqrt{\frac4n}
+$$
+Por la propiedad arquimediana, existe un $M \in \N$ tal que
+$\frac{4}{M} < \varepsilon^2$, y si $n \geq M$, entonces
+$\frac{4}{n} < \varepsilon^2$, de modo que
+$$
+    k_{n + 1} < \frac{2}{\sqrt{n}} < \varepsilon
+$$
+para una $\varepsilon$ arbitraria.

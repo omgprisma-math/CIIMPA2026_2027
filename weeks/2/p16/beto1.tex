@@ -1,0 +1,24 @@
+\clinesol[Alberto Velásquez]
+
+Si $n \geq 2$, podemos extender la desigualdad de Bernoulli (positiva) como sigue.
+$$
+    (1 + a)^n
+        = \sum_{k = 0}^n \binom{n}{k} a^k
+        \geq 1 + na + \frac{n(n - 1)}{2} a^2
+        > \frac{n(n - 1)}{2} a^2
+$$
+Luego, podemos expresar $b = \frac{1}{1 + a}$ con $a > 0$, así que
+\begin{align*}
+    n b^n
+    = n { \left( \frac{1}{1 + a} \right) }^n
+    = \frac{n}{(1 + a)^n}
+    &< \frac{n}{\left( \frac{n(n - 1)}{2} a^2 \right)} \\
+    &= \frac{2a^2}{n - 1}
+\end{align*}
+por lo que tenemos
+$$
+n b^n < \frac{2a^2}{n - 1}
+$$
+Ahora, recordemos que una sucesión converge a lo mismo que alguna
+de  sus colas, en particular, la sucesión de la derecha converge
+a lo mismo que $\left( \frac1n \right)$, esto es, $0$.
