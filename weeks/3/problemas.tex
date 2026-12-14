@@ -1,0 +1,206 @@
+\stepcounter{weeknum}
+
+\section{Semana \theweeknum}
+
+
+\subsection{Spivak, capítulo 21}
+\cprob{
+    Sea $0 < a_1 < b_1$ y definamos
+    $$
+        a_{n+1} = \sqrt{a_n b_n}, \quad b_{n+1} = \frac{a_n + b_n}{2}.
+    $$
+
+    \begin{enumerate}[label=(\alph*)]
+        \item Demostrar que cada una de las sucesiones $(a_n)$ y $(b_n)$
+            converge.
+
+        \item Demostrar que las dos tienen el mismo límite.
+    \end{enumerate}
+}
+
+\cprob {
+    \begin{enumerate}[label=(\alph*)]
+        \item Demostrar que
+            $$
+                \frac{1}{n+1} < \log(n + 1) - \log n < \frac1n.
+            $$
+
+        \item Si
+            $$
+                a_n = 1 + \frac12 + \frac13 + \cdots + \frac1n - \log n
+            $$
+            demostrar que la sucesión $(a_n)$ es decreciente y que
+            cada $a_n \geq 0$.
+    \end{enumerate}
+}
+
+\cprob {
+    \begin{enumerate}[label=(\alph*)]
+        \item Supongamos que $f$ es creciente en $[1, \infty)$.
+            Demostrar que
+            $$
+                f(1) + \cdots + f(n - 1)
+                < \int_1^n f(x) \, \mathrm{d}x
+                < f(2) + \cdots + f(n).
+            $$
+
+        \item Elijamos $f(x) = \log x$ y demuestre que
+            $$
+                \frac{ n^n }{ e^{n-1} }
+                < n!
+                < \frac{ {\left( n+1 \right)}^{n+1} }{ e^n }
+                < \frac{ n^{n+1} }{ e^{n-1} }.
+            $$
+            Sabiendo esto, demuestre que
+            $$
+                \lim_{n \to \infty} \frac{ \sqrt[n]{n!} }{n} = \frac1e
+            $$
+    \end{enumerate}
+}
+
+\cprob {
+    Demuestre que si $\lim_{n \to \infty} a_n = l$ entonces
+    $$
+        \lim_{n \to \infty} \frac{a_1 + \cdots + a_n}{n} = l.
+    $$
+}
+
+\cprob {
+    Supongamos que $f$ es continua y que
+    $\lim_{x \to \infty} f(x + 1) - f(x) = 0$. Demostrar que
+    $\lim_{x \to \infty} f(x)/x = 0$
+}
+
+\cprob {
+    Supongamos que $f$ es continua y que la sucesión
+    $$
+        x, f(x), f(f(x)), f(f(f(x))), \dots
+    $$
+    converge hacia $l$. Demuestre que $l$ es un punto fijo para $f$;
+    esto es, $f(l) = l$ .
+}
+
+\cprob {
+    Supongamos que $f: \R \to \R$ tal que para todo par $x, y \in R$
+    $$
+        \Abs{f(x) - f(y)} \leq c \Abs{x - y}
+    $$
+    con $c < 1$. Dicha función recibe el nombre de contracción.
+
+    \begin{enumerate}[label=(\alph*)]
+        \item Demostrar que $f$ es continua.
+        \item Demostrar que $f$ tiene a lo sumo un punto fijo.
+        \item Considerando la sucesión
+            $$x, f(x), f(f(x)), f(f(f(x))), \dots$$
+            demostrar que $f$ tiene un punto fijo.
+    \end{enumerate}
+}
+
+
+\subsection{Bartle, sección 3.2}
+\cprob {
+    Si $(b_n)$ es una secuencia acotada y $\lim (a_n) = 0$, demuestre
+    que $\lim (a_n b_n) = 0$.
+}
+
+\cprob {
+    Sea $y_n \coloneq \sqrt{n+1} - \sqrt{n}$ con $n \in \Z^+$. Demuestre
+    que $(\sqrt{n} y_n)$ converge, y encuentre el límite.
+}
+
+\cprob {
+    Demuestre que si $z_n \coloneq (a^n + b^n)^{1/n}$ con $0 < a < b$,
+    entonces $\lim (z_n) = b$.
+}
+
+\cprob {
+    Sea $X = (x_n)$ una sucesión de reales positivos tal que
+    $\lim (x_{n+1}/x_n) = L > 1$. Demuestre que $X$ no está acotada y
+    que no es convergente.
+}
+
+\cprob {
+    Sea $(x_n)$ una sucesión de reales positivos tal que
+    $\lim (x_n^{1/n}) = L < 1$. Demuestre que existe un $r$ con
+    $0 < r < 1$ tal que $0 < x_n < r^n$ para los $n$ suficientemente
+    grandes. Utilice esto para demostrar que $\lim (x_n) = 0$.
+}
+
+\cprob {
+    Supongamos que $(x_n)$ es convergente y que $(y_n)$ es tal que
+    para cualquier $\varepsilon > 0$ existe un $M$ tal que
+    $\Abs{x_n - y_n} < \varepsilon$ para todo $n \geq M$.
+    ¿Es $(y_n)$ convergente?
+}
+
+\cprob {
+    Demuestre que si $(x_n)$ y $(y_n)$ son sucesiones convergentes,
+    entonces las sucesiones $(u_n)$ y $(v_n)$ definidas por
+    $$
+        u_n \coloneq \max \{ x_n, y_n \} \quad v_n \coloneq \min \{ x_n, y_n \}
+    $$
+    son también convergentes.
+}
+
+
+\subsection{Spivak, capítulos 9 y 10}
+\cprob{
+    Supongamos que $f(a) = g(a)$ y que la derivada por izquierda de
+    $f$ en $a$ es igual a la derivada por derecha de $g$ en $a$.
+    Definamos $h$ como sigue.
+    $$
+        h(x) \coloneq \begin{cases}
+            f(x), & \text{si $x \leq a$} \\
+            g(x), & \text{si $x > a$}
+        \end{cases}
+    $$
+    Demuestre que $h$ es derivable en $a$.
+}
+
+\cprob {
+    Definamos $f$ como sigue.
+    $$
+        f(x) \coloneq \begin{cases}
+            x^2, & \text{si $x \in \Q$} \\
+            0, & \text{si $x \notin \Q$}
+        \end{cases}
+    $$
+    Demostrar que $f$ es derivable en $0$.
+}
+
+\cprob {
+    Sea $f$ una función tal que $\Abs{f(x)} \leq x^2$ para todo $x$.
+    Demostrar que $f$ es derivable en $0$.
+}
+
+\cprob {
+    Definamos $f$ como sigue.
+    $$
+        f(x) \coloneq \begin{cases}
+            0, & \text{si $x \notin \Q$} \\
+            \frac{1}{q}, & \text{si $x = \frac{p}{q}$ irreducible en $\Q$}
+        \end{cases}
+    $$
+    Demostrar que $f$ no es derivable en ningún lado.
+}
+
+\cprob {
+    Demostrar que si $f$ es una función par derivable,
+    entonces $f'(x) = -f'(-x)$.
+}
+
+\cprob {
+    Demostrar que si $f$ es una función impar derivable,
+    entonces $f'(x) = f'(-x)$.
+}
+
+\cprob {
+    Supongamos que $f(x) = x g(x)$ para alguna función continua en $0$.
+    Demostrar que $f$ es derivable en $0$, y hallar $f'(0)$ en términos
+    de $g$.
+}
+
+\cprob {
+    Supongamos que $f$ es derivable en $0$, y que $f(0) = 0$.
+    Demostrar que $f(x) = x g(x)$ para alguna función $g$ continua en $0$.
+}
