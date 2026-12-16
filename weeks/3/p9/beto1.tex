@@ -1,0 +1,46 @@
+\clinesol[Alberto Velásquez]
+
+Resolvamos el caso general, con $a, b \geq 0$. Sea
+$x_n \coloneq \sqrt{(n+a) (n+b)} - n$. Notemos que
+$(n+a) (n+b) = n^2 + (a + b)n + ab$, por lo que parecería deseable
+completar el cuadrado para tener una expresión más limpia con la que
+trabajar. Sin embargo, sólo intentaremos mantener el término del medio,
+mientras que plantearemos una desigualdad con el término final.
+Notemos que $n^2 + (a + b)n + c = (n + r)^2$ tiene una solución que
+hace funcionar al término del medio, esta siendo
+$$
+    n^2 + (a+b) n + \left( \frac{a + b}{2} \right)^2
+    = \left( n + \frac{a + b}{2} \right)^2
+$$
+y utilizando AM-GM, sabemos que
+$ab \leq \left( \frac{a + b}{2} \right)^2$, así que
+$$
+    (n + a)(n + b) \leq \left(n + \frac{a + b}{2} \right)^2.
+$$
+
+Para lograr una cota superior, sabemos que
+$$
+    \sqrt{(n+a)(n+b)} - n
+    \leq \sqrt{ \left(n + \frac{a + b}{2} \right)^2 } - n
+    = \left(n + \frac{a + b}{2} \right) - n
+    = \frac{a + b}{2}
+$$
+así que la sucesión constante $(a+b)/2$ mayorea a $(x_n)$.
+
+Para lograr una cota inferior, comencemos por reexpresar $x_n$ como
+sigue.
+\begin{align*}
+    x_n &= \left( \sqrt{(n+a)(n+b)} - n \right) \frac{ \sqrt{(n+a)(n+b)} + n }{ \sqrt{(n+a)(n+b)} + n } \\
+    &= \frac{ (n+a)(n+b) - n^2 }{ \sqrt{(n+a)(n+b)} + n } \\
+    &= \frac{ (a+b)n + ab }{ \sqrt{(n+a)(n+b)} + n }
+\end{align*}
+Utilizando la misma desigualdad que antes, notamos que
+$\sqrt{(n+a)(n+b)} \leq n + (a+b)/2$, de lo que se sigue que
+$$
+   \frac{ (a+b)n + ab }{ \sqrt{(n+a)(n+b)} + n }
+   \geq
+   \frac{ (a+b)n + ab }{ 2 n + (a + b)/2 }
+$$
+y si calculamos el límite de la sucesión que acota por debajo,
+obtenemos $(a+b)/2$; utilizando el \textit{Teorema del Sandwich},
+$\lim (x_n) = (a + b)/2$.

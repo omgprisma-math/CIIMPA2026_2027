@@ -1,0 +1,19 @@
+\clinesol[Alberto Velásquez]
+
+Como $L > 1$, es cierto que $L - 1 = r > 0$. Sabiendo que
+$\lim( x_{n+1} / x_n ) = L$, es cierto que para toda
+$\varepsilon$-vecindad $V_\varepsilon(L)$, existe un $K$ suficientemente
+grande, tal que si $n \geq K$, entonces
+$x_{n+1} / x_n \in V_\varepsilon(L)$. En específico, funciona para
+$V_r(L)$; también es cierto que si $x_{n+1} / x_n \in V_r(L)$ entonces
+$1 = L -r < x_{n+1}/x_n$. Luego, podemos ver que
+\begin{align*}
+    (L - r) x_n &< x_{n+1} \\
+    (L - r) x_{n+1} &< x_{n+2} \\
+    (L - r) x_{n+2} &< x_{n+3} \\
+    \vdots
+\end{align*}
+y por inducción se sigue que $(L - r)^m x_n < x_{n + m}$. Recordando que
+$1 < (L-r)$ y que $0 < x_n$, es cierto que la sucesión $( (L-r)^n x_n )$
+diverge, y como todas las sucesiones convergentes son acotadas,
+entonces tampoco converge.

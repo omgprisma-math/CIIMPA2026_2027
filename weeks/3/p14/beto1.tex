@@ -1,0 +1,20 @@
+\clinesol[Alberto Velásquez]
+
+Sabiendo que $\max \{x_n, y_n \} = (x_n + y_n + \Abs{x_n - y_n})/2$,
+como $\lim (x_n) = x$ y $\lim (y_n) = y$, es cierto que
+$\lim (x_n - y_n) = x - y$, y que eso implica que
+$\lim \Abs{x_n - y_n} = \Abs{x - y}$, por tanto,
+$$
+    \lim (u_n)
+    = \lim \left( \frac{ x_n + y_n + \Abs{x_n - y_n} }{2} \right)
+    = \frac{ x + y + \Abs{x - y} }{2}
+    .
+$$
+
+Similar, podemos hacer lo mismo $\min\{ v_n \}$,
+$$
+    \lim (v_n)
+    = \lim \left( \frac{ x_n + y_n - \Abs{x_n - y_n} }{2} \right)
+    = \frac{ x + y - \Abs{x - y} }{2}
+    .
+$$

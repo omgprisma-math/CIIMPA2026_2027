@@ -1,0 +1,17 @@
+\clinesol[Alberto Velásquez]
+
+Sea $s \in \R$ tal que $L < r < 1$ y sea $\varepsilon \coloneq r - L > 0$.
+Luego, es cierto que existe un $K$ suficientemente grande tal que si
+$n \geq K$, entonces
+$$
+    \Abs{ \sqrt[n]{ x_n } - L } < \varepsilon
+$$
+lo que implica que
+\begin{align*}
+    \sqrt[n]{ x_n } &< L + \varepsilon = L + (r - L) = r \\
+    x_n &< r^n
+\end{align*}
+Como la sucesión constante $(0)$ acota por debajo a $(x_n)$ y la
+$K$-cola de $(x_n)$ está acotada por arriba con $r^n$,
+sabiendo que $\lim (r^n) = 0$, por el \textit{Teorema del Sandwich},
+sabemos que $\lim (x_n) = 0$.
