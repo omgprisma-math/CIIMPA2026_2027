@@ -1,0 +1,20 @@
+\clinesol[Lisandro Romero]
+
+\begin{enumerate}
+	\item[(a y b)] Es suficiente mostrar que $f$ también coincide con $g$ en $\R\setminus A$ y como ambas son continuas, todos sus límites coinciden con sus imágenes. Sea $x\in \R\setminus A$, luego note que existe una sucesión $(a_{n})$ completamente contenida en $A$, tal que 
+	\begin{align*}
+		\lim_{n\to \infty} a_{n} = x
+	\end{align*}
+	como $f$ es continua, se cumple que 
+	\begin{align*}
+		\lim_{t\to x} f(t) &= f\left(\lim_{n\to \infty} a_{n}\right)\\
+		&= \lim_{n\to \infty} f(a_{n}) = \lim_{n\to \infty} g(a_{n})
+	\end{align*}
+	de este modo, el límite se calcula sobre una sucesión constante y por tanto $f(x)=0$. Y como las funciones $f$ y $g$ son continuas, dicho límite es el mismo que el de cualquier otra forma de aproximarse a $f(x)$.
+	
+	\item[(c)] Como $f(x)\geq g(x)$ en $A$, sea $x\in \R\setminus A$ y $(a_{n})$ una sucesión contenida en $A$ cuyo límite es $x$, entonces se tiene que 
+	\begin{align*}
+		f(x) = \lim_{t\to x} f(t) = \lim_{n\to \infty} f(a_{n}) \geq  \lim_{n\to \infty} g(a_{n}) = \lim_{t\to x} g(t) = g(x)
+	\end{align*}
+	de modo que se sigue que $f(x)\geq g(x)$ en $\R$. Ahora proveemos un contraejemplo para la versión que intercambia $\geq$ por $>$ en el enunciado. Considere las parábolas $f(x)=(x-\sqrt{2})^{2}$ y $g(x)=-f(x)$ y por conjunto denso tome a $\Q$, es inmediato que $f(x)>g(x)$ en $\Q$, pero vea que la única raíz de ambas funciones es $\sqrt{2}$ que  está fuera de $\Q$, pero que $f(\sqrt{2})=g(\sqrt{2})=0$ por lo que no se satisface que $f(x)>g(x)$ para todo $x\in \R$.
+\end{enumerate}
